@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">S70315_SOALAN1</string>
+    <string name="hint_bill">Bill Amount</string>
+    <string name="label_percentage">Percentages</string>
+    <string name="btn_calculate">Calculate</string>
+    <string name="label_bill">Bill</string>
+</resources>
